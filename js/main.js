@@ -4,9 +4,9 @@
 
 /* ── Stripe Payment Link URLs ───────────────────────────────── */
 const STRIPE_LINKS = {
-  '1-month':  'https://buy.stripe.com/28EaEX5oZ6OH0nbekra7C00',
-  '6-months': 'https://buy.stripe.com/cNi28r6t34Gzgm90tBa7C01',
-  '12-months':'https://buy.stripe.com/9B6fZh2cNa0Tgm9fova7C02',
+  '1-month':  'https://buy.stripe.com/fZu7sLcRrc918THdgna7C03',
+  '6-months': 'https://buy.stripe.com/cNifZhcRreh98THfova7C04',
+  '12-months':'https://buy.stripe.com/5kQ8wPdVv5KD7PD1xFa7C05',
 };
 
 /* ── EmailJS config ─────────────────────────────────────────── */
