@@ -3,490 +3,629 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Atkins Performance | Sport-Specific S&amp;C Coaching</title>
-  <meta name="description" content="Sport-specific strength and conditioning coaching built around your sport, your schedule, and your goals. MSc-qualified, evidence-based, weekly programming via TrainHeroic." />
-  <!-- Security headers -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com; connect-src https://api.web3forms.com https://www.google-analytics.com https://region1.google-analytics.com; frame-ancestors 'none';" />
+  <title>Atkins Performance | 1:1 Online Performance Coaching</title>
+  <meta name="description" content="1:1 online strength and conditioning coaching for athletes. New jump PRs, new lifting PRs, or pain-free training within 90 days." />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://api.web3forms.com https://api.emailjs.com;" />
   <meta http-equiv="X-Content-Type-Options" content="nosniff" />
-  <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <!-- Open Graph / social sharing -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Atkins Performance" />
-  <meta property="og:title" content="Atkins Performance | Sport-Specific S&C Coaching" />
-  <meta property="og:description" content="Sport-specific strength and conditioning coaching built around your sport, your schedule, and your goals. MSc-qualified, evidence-based." />
+  <meta property="og:title" content="Atkins Performance | 1:1 Online Performance Coaching" />
+  <meta property="og:description" content="1:1 online strength and conditioning coaching for athletes. New jump PRs, new lifting PRs, or pain-free training within 90 days." />
   <meta property="og:url" content="https://atkinsperformance.com/" />
-  <meta property="og:image" content="https://atkinsperformance.com/assets/logo.png" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Atkins Performance | Sport-Specific S&C Coaching" />
-  <meta name="twitter:description" content="Sport-specific strength and conditioning coaching built around your sport, your schedule, and your goals. MSc-qualified, evidence-based." />
-  <meta name="twitter:image" content="https://atkinsperformance.com/assets/logo.png" />
+  <meta property="og:image" content="https://atkinsperformance.com/assets/intro-poster.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <link rel="icon" type="image/png" href="assets/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M58FRPJT0F"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-M58FRPJT0F');
-  </script>
+  <style>
+    body { background: var(--black); }
+    section[id] { scroll-margin-top: var(--nav-h); }
+
+    .lp-hero { background: var(--black); padding: 80px 0 88px; }
+    .lp-hero__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+    .lp-hero h1 { color: #fff; font-size: clamp(2.55rem, 5vw, 4.1rem); font-weight: 900; line-height: .95; margin-bottom: 24px; }
+    .lp-hero h1 span { display: block; }
+    .lp-hero h1 .lp-hero__promise { color: var(--blue-light); font-size: .58em; line-height: 1.05; margin-top: 16px; }
+    .lp-guarantee { color: rgba(255,255,255,.75); font-size: 1.1875rem; line-height: 1.6; margin-bottom: 32px; max-width: 520px; }
+    .lp-guarantee strong { color: #fff; }
+
+    .lp-video { position: relative; aspect-ratio: 16 / 9; border: 1px solid var(--border-dark); border-radius: var(--radius); overflow: hidden; background: var(--navy-deep); box-shadow: 0 24px 60px rgba(0,0,0,.5); }
+    .lp-video video, .lp-video iframe { width: 100%; height: 100%; border: 0; display: block; object-fit: cover; }
+
+    .lp-system { background: var(--black); padding: 0 0 96px; }
+    .lp-panel { background: var(--navy-deep); border: 1px solid var(--border-dark); border-radius: var(--radius); padding: 52px 56px; }
+    .lp-panel h2 { color: #fff; text-align: center; padding-bottom: 22px; margin-bottom: 36px; border-bottom: 2px solid var(--blue); }
+    .lp-system__list { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 56px; }
+    .lp-system__list li { position: relative; padding-left: 26px; }
+    .lp-system__list li::before { content: ''; position: absolute; left: 0; top: 9px; width: 9px; height: 9px; border-radius: 50%; background: var(--blue-light); }
+    .lp-system__list strong { display: block; color: #fff; font-size: 1.0625rem; }
+    .lp-system__list span { color: rgba(255,255,255,.65); font-size: .9375rem; }
+
+    .lp-results { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .lp-result { background: var(--black); border: 1px solid var(--border-dark); border-radius: var(--radius); padding: 36px; display: flex; flex-direction: column; }
+    .lp-result h3 { color: #fff; font-size: 1.75rem; margin-bottom: 2px; }
+    .lp-result__headline { color: #fff; font-size: 1.25rem; font-weight: 600; line-height: 1.5; margin-bottom: 24px; }
+    .lp-result h3 { margin-top: auto; }
+    .lp-results:has(details[open]) { align-items: start; }
+    .lp-result details { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border-dark); }
+    .lp-result summary { color: #fff; font-weight: 600; cursor: pointer; }
+    .section--dark .lp-result details p { color: rgba(255,255,255,.75); line-height: 1.7; margin-top: 14px; }
+    .section--dark .lp-result__sport { color: var(--blue-light); font-weight: 600; font-size: .9375rem; }
+
+
+    .lp-pricing { grid-template-columns: 1fr 1fr; max-width: 820px; margin: 0 auto; }
+    .lp-pricing .pricing-card__sub, .lp-pricing .pricing-card__price .period { color: rgba(255,255,255,.65); }
+
+
+    .lp-footer { background: var(--black); border-top: 1px solid var(--border-dark); padding: 28px 0; }
+    .lp-footer .footer__bottom { padding-top: 0; color: rgba(255,255,255,.55); }
+    .lp-footer .footer__bottom a { color: rgba(255,255,255,.7); }
+
+    #signup label, #signup .form-hint { color: rgba(255,255,255,.7); }
+
+    :focus-visible { outline: 2px solid var(--blue-light); outline-offset: 3px; }
+
+    @media (max-width: 900px) {
+      .lp-hero { padding: 48px 0 64px; }
+      .lp-hero__grid { grid-template-columns: 1fr; gap: 40px; }
+      .lp-results { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .container { padding: 0 20px; }
+      .lp-system { padding-bottom: 64px; }
+      .lp-panel { padding: 36px 24px; }
+      .lp-system__list, .lp-pricing { grid-template-columns: 1fr; }
+      .lp-result { padding: 26px 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
 </head>
 <body>
 
-<!-- ── Navigation ──────────────────────────────────────── -->
 <nav class="nav">
   <div class="container">
     <div class="nav__inner">
-      <a class="nav__logo" href="index.html" aria-label="Atkins Performance home">
-        <img src="assets/logo.png" alt="Atkins Performance" />
-      </a>
+      <a class="nav__logo" href="#top" aria-label="Atkins Performance home"><img src="assets/logo.png" alt="Atkins Performance" /></a>
       <ul class="nav__links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="#system">The System</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#pricing">Pricing</a></li>
       </ul>
-      <a class="btn btn--primary btn--sm nav__cta" href="signup.html">Get Started</a>
-      <button class="nav__hamburger" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
+      <a class="btn btn--primary btn--sm nav__cta" href="#signup">Sign up</a>
+      <button class="nav__hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </nav>
-<nav class="nav__mobile">
-  <a href="index.html">Home</a>
-  <a href="about.html">About</a>
-  <a href="services.html">Services</a>
-  <a href="pricing.html">Pricing</a>
-  <a class="btn btn--primary" href="signup.html">Get Started</a>
+<nav class="nav__mobile" aria-label="Mobile">
+  <a href="#system">The System</a>
+  <a href="#results">Results</a>
+  <a href="#pricing">Pricing</a>
+  <a class="btn btn--primary" href="#signup">Sign up</a>
 </nav>
 
-<!-- ── Hero ────────────────────────────────────────────── -->
-<section class="hero">
-  <div class="hero__bg"></div>
-  <div class="hero__photo" style="background-image:url('assets/alan-volleyball.png'); background-position: center 15%;"></div>
-
-  <div class="container">
-    <div class="hero__content">
-
-      <!-- Credential badges — like the laurels on Garage Strength -->
-      <div class="hero__badges">
-        <div class="hero__badge">
-          <span>
-            <strong>MSc</strong>
-            Loughborough University
-          </span>
-        </div>
-        <div class="hero__badge-divider"></div>
-        <div class="hero__badge">
-          <span>
-            <strong>100%</strong>
-            Individualised programming
-          </span>
-        </div>
-        <div class="hero__badge-divider"></div>
-        <div class="hero__badge">
-          <span>
-            <strong>7</strong>
-            Sports &amp; counting
-          </span>
-        </div>
-      </div>
-
-      <h1 class="display-xl hero__title">
-        Train Like<br />
-        an Athlete.<br />
-        <em>Programmed<br />Like a Pro.</em>
-      </h1>
-
-      <p class="hero__sub">
-        Sport-specific strength &amp; conditioning coaching built around your sport, your schedule, and your goals.
-      </p>
-
+<!-- ── Hero: guarantee + video ─────────────────────────── -->
+<section class="lp-hero" id="top">
+  <div class="container lp-hero__grid">
+    <div>
+      <span class="eyebrow eyebrow--light">1:1 online performance coaching</span>
+      <h1><span>Jump higher.</span> <span>Impact your games.</span> <span>Train pain free.</span> <span class="lp-hero__promise">Become the athlete you know you can be.</span></h1>
+      <p class="lp-guarantee"><strong>My guarantee:</strong> within 90 days you'll hit new jump PRs, new lifting PRs, or be training without pain.</p>
       <div class="hero__actions">
-        <a class="btn btn--primary btn--large" href="signup.html">Start Training — £60/mo</a>
-        <a class="btn btn--outline btn--large" href="services.html">How It Works</a>
+        <a class="btn btn--primary btn--large" href="#signup">Sign up now</a>
+        <a class="btn btn--outline btn--large" href="#results">Results</a>
       </div>
     </div>
-  </div>
 
-  <div class="hero__scroll">
-    <span>Scroll</span>
-    <div class="hero__scroll-line"></div>
+    <div class="lp-video">
+      <video src="assets/intro.mp4" poster="assets/intro-poster.jpg" controls playsinline preload="metadata" aria-label="Alan introduces Atkins Performance coaching"></video>
+    </div>
   </div>
 </section>
 
-<!-- ── Marquee ──────────────────────────────────────────── -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__track">
-    <!-- Duplicated for seamless loop -->
-    <span class="marquee__item">Sport-Specific Programming</span>
-    <span class="marquee__item">MSc Qualified Coach</span>
-    <span class="marquee__item">Weekly via TrainHeroic</span>
-    <span class="marquee__item">Daily WhatsApp Support</span>
-    <span class="marquee__item">Evidence-Based Methods</span>
-    <span class="marquee__item">Loughborough University</span>
-    <span class="marquee__item">Starting £60/month</span>
-    <span class="marquee__item">No Generic Templates</span>
-    <span class="marquee__item">Sport-Specific Programming</span>
-    <span class="marquee__item">MSc Qualified Coach</span>
-    <span class="marquee__item">Weekly via TrainHeroic</span>
-    <span class="marquee__item">Daily WhatsApp Support</span>
-    <span class="marquee__item">Evidence-Based Methods</span>
-    <span class="marquee__item">Loughborough University</span>
-    <span class="marquee__item">Starting £60/month</span>
-    <span class="marquee__item">No Generic Templates</span>
-  </div>
-</div>
-
-<!-- ── Stats Strip ──────────────────────────────────────── -->
-<div class="stats-strip">
+<!-- ── What's included ─────────────────────────────────── -->
+<section class="lp-system" id="system">
   <div class="container">
-    <div class="stats-strip__grid">
-      <div class="stat-item fade-up">
-        <div class="stat-item__value">MSc</div>
-        <div class="stat-item__label">Loughborough University</div>
-      </div>
-      <div class="stat-item fade-up">
-        <div class="stat-item__value">7+</div>
-        <div class="stat-item__label">Sports programmed for</div>
-      </div>
-      <div class="stat-item fade-up">
-        <div class="stat-item__value">52</div>
-        <div class="stat-item__label">Weeks/year of coaching</div>
-      </div>
-      <div class="stat-item fade-up">
-        <div class="stat-item__value">1:1</div>
-        <div class="stat-item__label">Fully personalised</div>
-      </div>
+    <div class="lp-panel">
+      <h2 class="display-md">The complete system</h2>
+      <ul class="lp-system__list">
+        <li><strong>Personalised programming</strong><span>Built around your sport, your week and your schedule, and sent to an app on your phone every week.</span></li>
+        <li><strong>Direct contact with me</strong><span>You message me on WhatsApp and I'm the one who answers.</span></li>
+        <li><strong>Replies within 24 hours, guaranteed</strong><span>Ask a question or tell me your week has changed. You'll hear back within a day.</span></li>
+        <li><strong>Video analysis and form checks</strong><span>Send me your lifts and jumps. I'll tell you what to fix and how.</span></li>
+        <li><strong>Nutrition guidance</strong><span>Realistic targets for eating to perform and recover.</span></li>
+        <li><strong>Supplement guidance</strong><span>What's worth taking for your situation, and what isn't.</span></li>
+      </ul>
     </div>
   </div>
-</div>
+</section>
 
-<!-- ── What We Do ───────────────────────────────────────── -->
-<section class="section section--dark">
+<!-- ── Client results ──────────────────────────────────── -->
+<section class="section section--dark" id="results">
   <div class="container">
     <div class="section__header">
-      <span class="eyebrow eyebrow--light">The Service</span>
-      <h2 class="display-md">What You Get</h2>
-      <p>Evidence-based, sport-specific coaching delivered remotely. No templates — every programme is built around you from scratch.</p>
+      <h2 class="display-md">Client results</h2>
+      <p>From athletes I coach.</p>
     </div>
-
-    <div class="feature-cards">
-      <div class="feature-card fade-up">
-        <div class="feature-card__num">01</div>
-        <div class="feature-card__icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
-        </div>
-        <h3>Sport-Specific Programming</h3>
-        <p>Your programme is built around the physical demands of your sport — not a copy-paste template. Every set and rep has a purpose tied to your on-field performance.</p>
-      </div>
-      <div class="feature-card fade-up">
-        <div class="feature-card__num">02</div>
-        <div class="feature-card__icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-        </div>
-        <h3>Weekly Plans via TrainHeroic</h3>
-        <p>Programmes written and delivered every week — adapting to your competition dates, schedule changes, fatigue, and progress in real time.</p>
-      </div>
-      <div class="feature-card fade-up">
-        <div class="feature-card__num">03</div>
-        <div class="feature-card__icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-        </div>
-        <h3>Daily WhatsApp Support</h3>
-        <p>One guaranteed reply per day for form checks, questions, schedule updates, and anything else. Real support from a real coach — not automated.</p>
-      </div>
+    <div class="lp-results">
+      <article class="lp-result">
+        <blockquote class="lp-result__headline">&ldquo;My knee pain has completely disappeared and I'm able to play volleyball without worrying about it again. I've also achieved a 38.8" vertical and am working towards reaching the 40" mark, something I wouldn't have imagined possible a year ago.&rdquo;</blockquote>
+        <h3>Mirren</h3>
+        <p class="lp-result__sport">Volleyball</p>
+        <details>
+          <summary>Read Mirren's full review</summary>
+          <p>I've been working with Alan for just over seven months now, having initially come to him with pretty severe patellar tendinitis that had kept me out of volleyball for over nine months. At the time, I was experiencing frequent knee pain, often waking up with discomfort, and flare-ups from everyday activities, including walking up and down stairs.</p>
+          <p>Alan clearly explained what the issue was and his plan to fix it, along with targets we wanted to achieve. At the start of the programme, I was travelling for work often so didn't always have access to all the ideal equipment but Alan always provided alternatives and has been very responsive.</p>
+          <p>If you're looking for someone who understands their field, will clearly explain what you're doing and why, and will work around your needs, I would highly recommend Alan!</p>
+        </details>
+      </article>
+      <article class="lp-result">
+        <blockquote class="lp-result__headline">&ldquo;Thanks to Alan, I've added 4 inches to my vertical jump, hit considerably harder than last season, and now experience little to no knee pain!!!&rdquo;</blockquote>
+        <h3>Daniel</h3>
+        <p class="lp-result__sport">Volleyball</p>
+        <details>
+          <summary>Read Daniel's full review</summary>
+          <p>I've been working with Alan for about 5 months, and I joined with the aim of increasing my vertical jump and hitting power whilst playing volleyball and improving my overall tendon health to avoid injury. My main issue was a power/form deficit. He structured my training program to address these specific technical areas, breaking down movement mechanics to help me learn proper form and effectively apply the strength I had built. Throughout the process, he actively adapted the routine to fit my evolving needs and consistently provided clear, detailed feedback to keep me progressing.</p>
+          <p>I have already recommended the Atkins Performance programme to many of my friends as it was easily the best investment I have made in 2026, and I cannot wait to see what other milestones I hit with Alan in the upcoming year!</p>
+        </details>
+      </article>
+      <article class="lp-result">
+        <blockquote class="lp-result__headline">&ldquo;Now my jump has actually increased to a few inches higher than it was pre injury, and I finally made it into my university men's 1 team like I've been wanting to for the last couple of seasons.&rdquo;</blockquote>
+        <h3>Michael</h3>
+        <p class="lp-result__sport">Volleyball</p>
+        <details>
+          <summary>Read Michael's full review</summary>
+          <p>After working with Alan for 4 months I can't recommend him more. I've had a problem of constantly spraining my ankle that has held me back every season for the last few years, and I feel like every time I come back I just sprain it again.</p>
+          <p>Alan worked with me throughout my full rehab from my most recent sprain, and kept me in the loop the entire time with what we were doing and how to come back from it. After the recovery we started training properly and it's never been so easy to just follow a plan without problems. We worked on strengthening my ankles to lower the chance of future sprains. Every time I had a question I would send it to him, and it felt like he always had an answer and a reason for doing what he was doing with me. I think that clarity is what I appreciated most.</p>
+          <p>Now my jump has actually increased to a few inches higher than it was pre injury, and I finally made it into my university men's 1 team like I've been wanting to for the last couple of seasons. Highly recommend Alan's coaching to anyone in the same issue as me.</p>
+        </details>
+      </article>
+      <article class="lp-result">
+        <blockquote class="lp-result__headline">&ldquo;My lifts improved across the board, my vertical increased, and I even achieved my first unassisted pull-up.&rdquo;</blockquote>
+        <h3>Kyle</h3>
+        <p class="lp-result__sport">Volleyball</p>
+        <details>
+          <summary>Read Kyle's full review</summary>
+          <p>I trained on my own for over a year before joining Alan's program, with goals of improving my volleyball performance, core strength, and overall functional fitness. Progression was slow at best, I plateaued on most lifts and saw no improvement in my vertical jump.</p>
+          <p>After just three months on Alan's program, everything changed. My lifts improved across the board, my vertical increased, and I even achieved my first unassisted pull-up. These gains translated directly into volleyball, my serve and hitting speed improved, and my coaches started playing me as an outside during training as my ability at the net improved.</p>
+          <p>The biggest difference was how tailored the program was. Alan took the time to understand my goals, current ability, habits, and available facilities, and regularly adjusted the plan based on what worked for me. He also supported me with my diet, setting realistic protein targets and suggesting supplements that fit my situation. Throughout the process, he explained the reasoning behind everything, which made me more confident and consistent. I cannot recommend Alan enough.</p>
+        </details>
+      </article>
+      <article class="lp-result">
+        <blockquote class="lp-result__headline">&ldquo;What sets Alan apart isn't just his knowledge of training and nutrition, but how genuinely invested he is in your progress. You never feel like you're going through the journey alone.&rdquo;</blockquote>
+        <h3>Amin</h3>
+        <p class="lp-result__sport">Volleyball</p>
+        <details>
+          <summary>Read Amin's full review</summary>
+          <p>Working with Alan has genuinely been one of the best decisions I've made for myself. He helped me achieve my weight loss goals through fantastic nutritional advice and a detailed workout plan, complete with exercise videos and regular weekly updates to keep me on track.</p>
+          <p>Losing weight was never easy for me, especially when it came to staying motivated and consistent. However, what really sets him apart is the level of support and dedication he gives you throughout the journey. He was always there to encourage me, push me when I needed it and keep me accountable, even on the days when I struggled to find the motivation myself.</p>
+          <p>Our weekly calls made a huge difference, and having the opportunity to occasionally train together made the experience even better. I never felt like I was doing it alone. He genuinely cared about my progress and always made sure I was moving in the right direction.</p>
+          <p>More than just helping me lose weight, he helped me build confidence, develop healthier habits and finally feel comfortable and happy in my own body. I honestly couldn't recommend him enough to anyone looking to make a positive and lasting change to their lifestyle. The results speak for themselves, but the confidence I've gained is worth even more.</p>
+        </details>
+      </article>
+      <article class="lp-result">
+        <blockquote class="lp-result__headline">&ldquo;From taking my lifestyle and goals into account to creating plans that fit alongside my schedule, Alan went above and beyond for me.&rdquo;</blockquote>
+        <h3>Joe</h3>
+        <p class="lp-result__sport">Football</p>
+        <details>
+          <summary>Read Joe's full review</summary>
+          <p>After some time using Atkins Performance for my gym programmes, I can honestly say the service is top tier. From taking my lifestyle and goals into account to creating plans that fit alongside my schedule, Alan went above and beyond for me. He was always available for any questions I had, explained the different blocks thoroughly and why we were doing what we were doing. Thoroughly recommend for anyone on the fence.</p>
+        </details>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- ── Testimonials ──────────────────────────────────────── -->
-<section class="section testimonials">
+<!-- ── Pricing ─────────────────────────────────────────── -->
+<section class="section section--black" id="pricing">
   <div class="container">
     <div class="section__header">
-      <span class="eyebrow eyebrow--light">Results</span>
-      <h2 class="display-md">What Athletes Say</h2>
+      <h2 class="display-md">Pricing</h2>
+      <p>Both options include everything above, with a 3-month minimum.</p>
     </div>
-    <div class="testimonials-wrap">
-      <div class="testimonials-track">
-        <div class="testimonial">
-          <p class="testimonial__quote">I trained on my own for over a year before joining Alan's program, with goals of improving my volleyball performance, core strength, and overall functional fitness. Progression was slow at best, I plateaued on most lifts and saw no improvement in my vertical jump. After just three months on Alan's program, everything changed. My lifts improved across the board, my vertical increased, and I even achieved my first unassisted pull-up. These gains translated directly into volleyball, my serve and hitting speed improved, and my coaches started playing me as an outside during training as my ability at the net improved. The biggest difference was how tailored the program was. Alan took the time to understand my goals, current ability, habits, and available facilities, and regularly adjusted the plan based on what worked for me. He also supported me with my diet, setting realistic protein targets and suggesting supplements that fit my situation. Throughout the process, he explained the reasoning behind everything, which made me more confident and consistent. I cannot recommend Alan enough.</p>
-          <div class="testimonial__author">Kyle</div>
-          <div class="testimonial__sport">Volleyball</div>
-        </div>
-        <div class="testimonial">
-          <p class="testimonial__quote">After some time using Atkins Performance for my gym programmes, I can honestly say the service is top tier. From taking my lifestyle and goals into account to creating plans that fit alongside my schedule, Alan went above and beyond for me. He was always available for any questions I had, explained the different blocks thoroughly and why we were doing what we were doing. Thoroughly recommend for anyone on the fence.</p>
-          <div class="testimonial__author">Joe</div>
-          <div class="testimonial__sport">Football</div>
-        </div>
+    <div class="pricing-grid lp-pricing">
+      <div class="pricing-card">
+        <div class="pricing-card__name">Monthly</div>
+        <div class="pricing-card__price"><span class="currency">£</span><span class="amount">130</span><span class="period">a month</span></div>
+        <p class="pricing-card__sub">Spread the cost. 3-month minimum (£390), then monthly until you cancel.</p>
+        <a class="btn btn--outline btn--block" href="#signup" data-plan="monthly">Choose monthly</a>
       </div>
-    </div>
-    <div class="carousel__dots">
-      <button class="carousel__dot active" aria-label="Slide 1"></button>
-      <button class="carousel__dot" aria-label="Slide 2"></button>
+      <div class="pricing-card pricing-card--featured">
+        <div class="pricing-card__badge">Save £40</div>
+        <div class="pricing-card__name">3 months paid in full</div>
+        <div class="pricing-card__price"><span class="currency">£</span><span class="amount">350</span><span class="period">every 3 months</span></div>
+        <p class="pricing-card__sub">Pay 3 months upfront and save £40. Renews every 3 months until you cancel.</p>
+        <a class="btn btn--primary btn--block" href="#signup" data-plan="3-months">Choose 3 months</a>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ── About teaser (split) ─────────────────────────────── -->
-<section class="split">
-  <div class="split__image">
-    <div class="split__image-inner">
-      <img src="assets/alan-lifting-deadlift.png" alt="Alan Atkins coaching in the gym" />
-    </div>
-  </div>
-  <div class="split__content">
-    <span class="eyebrow eyebrow--light">The Coach</span>
-    <h2 class="display-md">Alan Atkins</h2>
-    <p>MSc Strength &amp; Conditioning — Loughborough University. Multi-sport athlete. Built this because he couldn't find the coaching he wanted as a student athlete.</p>
-
-    <div class="cred-list">
-      <div class="cred-item">
-        <div class="cred-item__check">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        </div>
-        <span>MSc S&amp;C, Loughborough University (graduating Sept 2026)</span>
-      </div>
-      <div class="cred-item">
-        <div class="cred-item__check">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        </div>
-        <span>Volleyball &amp; basketball player and coach</span>
-      </div>
-      <div class="cred-item">
-        <div class="cred-item__check">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        </div>
-        <span>Football, rugby, boxing, sprinting background</span>
-      </div>
-      <div class="cred-item">
-        <div class="cred-item__check">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        </div>
-        <span>Hundreds of hours of independent performance research</span>
-      </div>
-    </div>
-
-    <div class="btn-row">
-      <a class="btn btn--primary" href="about.html">Read Alan's Story</a>
-    </div>
-  </div>
-</section>
-
-<!-- ── Who It's For ──────────────────────────────────────── -->
-<section class="section section--black">
+<!-- ── Sign-up questionnaire ───────────────────────────── -->
+<section class="section section--black" id="signup" style="padding-top:0;">
   <div class="container">
     <div class="section__header">
-      <span class="eyebrow eyebrow--light">Who This Is For</span>
-      <h2 class="display-md">Built for Athletes<br />Who Take Their Sport Seriously</h2>
-      <p>If you're training hard but without a plan built for your sport, this is for you.</p>
+      <h2 class="display-md">Ready to start?</h2>
+      <p>Fill this in, then pay securely through Stripe. I'll message you within 24 hours to get you started.</p>
     </div>
-    <div class="audience-grid">
-      <div class="audience-pill fade-up">
-        <span class="audience-pill__dot"></span>
-        University athletes (BUCS &amp; beyond)
+    <div class="form-wrap">
+      <div class="form-confirm" id="formConfirm">
+        <div class="form-confirm__icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h3>You're Signed Up!</h3>
+        <p>Thanks for signing up. Alan will review your details and be in touch within 24 hours to get you started.</p>
       </div>
-      <div class="audience-pill fade-up">
-        <span class="audience-pill__dot"></span>
-        Club-level team sport players
-      </div>
-      <div class="audience-pill fade-up">
-        <span class="audience-pill__dot"></span>
-        Semi-professional athletes
-      </div>
-      <div class="audience-pill fade-up">
-        <span class="audience-pill__dot"></span>
-        Individual sport athletes
-      </div>
-      <div class="audience-pill fade-up">
-        <span class="audience-pill__dot"></span>
-        Athletes returning from injury
-      </div>
-      <div class="audience-pill fade-up">
-        <span class="audience-pill__dot"></span>
-        Anyone done with generic programmes
-      </div>
-    </div>
-    <div class="text-center mt-40">
-      <a class="btn btn--outline" href="services.html">See How It Works</a>
+
+      <form id="signupForm" novalidate>
+
+        <!-- Honeypot: hidden from real users, bots fill it, triggers silent reject -->
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" />
+
+        <!-- 1. Personal Info -->
+        <div class="form-section">
+          <h3 class="form-section__title">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            Personal Information
+          </h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName">Full name <span class="req">*</span></label>
+              <input type="text" id="fullName" name="fullName" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email address <span class="req">*</span></label>
+              <input type="email" id="email" name="email" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="dob">Date of birth <span class="req">*</span></label>
+              <input type="date" id="dob" name="dob" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone number <span class="req">*</span></label>
+              <input type="tel" id="phone" name="phone" required autocomplete="tel" />
+              <span class="form-hint">Used for WhatsApp support</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Physical Profile -->
+        <div class="form-section">
+          <h3 class="form-section__title">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            Physical Profile
+          </h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="bodyweight">Bodyweight (kg) <span class="req">*</span></label>
+              <input type="number" id="bodyweight" name="bodyweight" min="30" max="200" step="0.5" required />
+            </div>
+            <div class="form-group">
+              <label for="height">Height (cm) <span class="req">*</span></label>
+              <input type="number" id="height" name="height" min="130" max="230" required />
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Training Background -->
+        <div class="form-section">
+          <h3 class="form-section__title">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            Training Background
+          </h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="trainingAge">Training age <span class="req">*</span></label>
+              <select id="trainingAge" name="trainingAge" required>
+                <option value="" disabled selected>Select...</option>
+                <option value="<1">Less than 1 year</option>
+                <option value="1-2">1–2 years</option>
+                <option value="2-4">2–4 years</option>
+                <option value="4+">4+ years</option>
+              </select>
+              <span class="form-hint">How long have you been strength training?</span>
+            </div>
+            <div class="form-group">
+              <label for="trainingFreq">Current S&amp;C sessions/week <span class="req">*</span></label>
+              <select id="trainingFreq" name="trainingFreq" required>
+                <option value="" disabled selected>Select...</option>
+                <option value="0">0</option>
+                <option value="1-2">1–2</option>
+                <option value="3-4">3–4</option>
+                <option value="5+">5+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="sport">Current sport(s) <span class="req">*</span></label>
+              <input type="text" id="sport" name="sport" required placeholder="e.g. Rugby, Basketball" />
+            </div>
+            <div class="form-group">
+              <label for="position">Position / event</label>
+              <input type="text" id="position" name="position" placeholder="e.g. Flanker, Point Guard" />
+            </div>
+            <div class="form-group form-grid--full">
+              <label for="compLevel">Competition level <span class="req">*</span></label>
+              <select id="compLevel" name="compLevel" required>
+                <option value="" disabled selected>Select...</option>
+                <option value="recreational">Recreational</option>
+                <option value="club">Club</option>
+                <option value="university">University (BUCS)</option>
+                <option value="semi-pro">Semi-professional</option>
+                <option value="professional">Professional</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Season & Schedule -->
+        <div class="form-section">
+          <h3 class="form-section__title">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Season &amp; Schedule
+          </h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="seasonStatus">Currently in-season or off-season? <span class="req">*</span></label>
+              <select id="seasonStatus" name="seasonStatus" required>
+                <option value="" disabled selected>Select...</option>
+                <option value="in-season">In-season</option>
+                <option value="off-season">Off-season</option>
+                <option value="pre-season">Pre-season</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="nextSeason">Next season / competition start <span class="req">*</span></label>
+              <input type="text" id="nextSeason" name="nextSeason" required placeholder="e.g. September" />
+            </div>
+            <div class="form-group form-grid--full">
+              <label for="practiceHours">Hours/week of sport-specific training or practice <span class="req">*</span></label>
+              <input type="number" id="practiceHours" name="practiceHours" min="0" max="40" step="0.5" required />
+              <span class="form-hint">Critical for managing total training load</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Strength Benchmarks -->
+        <div class="form-section">
+          <h3 class="form-section__title">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v6a6 6 0 0 0 12 0V4"/><line x1="4" y1="20" x2="20" y2="20"/></svg>
+            Strength Benchmarks
+          </h3>
+          <p style="font-size:.875rem;color:rgba(255,255,255,.4);margin-bottom:20px;">Optional, enter 0 or leave blank if untested.</p>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="squat1rm">Back squat 1RM or estimated max (kg)</label>
+              <input type="number" id="squat1rm" name="squat1rm" min="0" max="400" placeholder="0" />
+            </div>
+            <div class="form-group">
+              <label for="clean1rm">Power clean 1RM or estimated max (kg)</label>
+              <input type="number" id="clean1rm" name="clean1rm" min="0" max="300" placeholder="0" />
+            </div>
+            <div class="form-group">
+              <label for="bench1rm">Bench press 1RM or estimated max (kg)</label>
+              <input type="number" id="bench1rm" name="bench1rm" min="0" max="300" placeholder="0" />
+            </div>
+            <div class="form-group">
+              <label for="otherLifts">Other lifts you regularly test</label>
+              <input type="text" id="otherLifts" name="otherLifts" placeholder="e.g. Deadlift 140kg" />
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Goals & Injury History -->
+        <div class="form-section">
+          <h3 class="form-section__title">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Goals &amp; Injury History
+          </h3>
+          <div class="form-grid">
+            <div class="form-group form-grid--full">
+              <label for="primaryGoal">Primary goal from this programme <span class="req">*</span></label>
+              <textarea id="primaryGoal" name="primaryGoal" rows="3" required placeholder="e.g. Improve first-step speed and reduce injury risk during basketball season"></textarea>
+            </div>
+            <div class="form-group form-grid--full">
+              <label for="currentInjuries">Any current injuries or pain? <span class="req">*</span></label>
+              <textarea id="currentInjuries" name="currentInjuries" rows="2" required placeholder="e.g. Mild left knee pain, or write 'None'"></textarea>
+            </div>
+            <div class="form-group form-grid--full">
+              <label for="pastInjuries">Any previous significant injuries?</label>
+              <textarea id="pastInjuries" name="pastInjuries" rows="2" placeholder="e.g. ACL reconstruction 2022, shoulder surgery, etc."></textarea>
+            </div>
+            <div class="form-group">
+              <label for="physio">Currently working with a physio? <span class="req">*</span></label>
+              <select id="physio" name="physio" required>
+                <option value="" disabled selected>Select...</option>
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="medicalConditions">Medical conditions Alan should know about?</label>
+              <input type="text" id="medicalConditions" name="medicalConditions" placeholder="e.g. Asthma, or write 'None'" />
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Gym & Equipment -->
+        <div class="form-section">
+          <h3 class="form-section__title">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="2"/><path d="M16 7V5a2 2 0 0 0-4 0v2M8 7V5a2 2 0 0 0-4 0v2M2 12h20"/></svg>
+            Gym &amp; Equipment
+          </h3>
+          <div class="form-grid">
+            <div class="form-group form-grid--full">
+              <label for="gymName">What gym do you train at? <span class="req">*</span></label>
+              <input type="text" id="gymName" name="gymName" required placeholder="e.g. University gym, PureGym Manchester" />
+            </div>
+            <div class="form-group form-grid--full">
+              <label>Available equipment <span class="req">*</span></label>
+              <div class="checkbox-grid" style="margin-top:8px;">
+                <label class="checkbox-label"><input type="checkbox" name="equipment" value="barbell" /> Barbell</label>
+                <label class="checkbox-label"><input type="checkbox" name="equipment" value="squat-rack" /> Squat rack</label>
+                <label class="checkbox-label"><input type="checkbox" name="equipment" value="dumbbells" /> Dumbbells</label>
+                <label class="checkbox-label"><input type="checkbox" name="equipment" value="pullup-bar" /> Pull-up bar</label>
+                <label class="checkbox-label"><input type="checkbox" name="equipment" value="cable-machine" /> Cable machine</label>
+                <label class="checkbox-label"><input type="checkbox" name="equipment" value="plyo-boxes" /> Plyometric boxes</label>
+                <label class="checkbox-label"><input type="checkbox" name="equipment" value="resistance-bands" /> Resistance bands</label>
+                <label class="checkbox-label"><input type="checkbox" name="equipment" value="other" /> Other</label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Membership & Logistics -->
+        <div class="form-section">
+          <h3 class="form-section__title">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            Membership &amp; Logistics
+          </h3>
+          <div class="form-grid">
+            <div class="form-group form-grid--full">
+              <label>Preferred membership <span class="req">*</span></label>
+              <div class="radio-group" style="margin-top:8px;">
+                <label class="radio-label"><input type="radio" name="membership" value="monthly" required /> £130 a month (3-month minimum)</label>
+                <label class="radio-label"><input type="radio" name="membership" value="3-months" /> £350 every 3 months, paid in full upfront</label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="hearAbout">How did you hear about Atkins Performance? <span class="req">*</span></label>
+              <select id="hearAbout" name="hearAbout" required>
+                <option value="" disabled selected>Select...</option>
+                <option value="instagram">Instagram</option>
+                <option value="youtube">YouTube</option>
+                <option value="referral">Friend or referral</option>
+                <option value="google">Google search</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group form-grid--full">
+              <label for="additionalInfo">Anything else you'd like Alan to know?</label>
+              <textarea id="additionalInfo" name="additionalInfo" rows="3" placeholder="Any extra context about your sport, schedule, goals, or situation"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Content Consent -->
+        <div class="form-section">
+          <h3 class="form-section__title">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Content Consent
+          </h3>
+          <div class="form-group">
+            <label>Are you happy for anonymised training data or progress to be used in content or case studies? <span class="req">*</span></label>
+            <div class="radio-group" style="margin-top:8px;">
+              <label class="radio-label"><input type="radio" name="contentConsent" value="yes" required /> Yes</label>
+              <label class="radio-label"><input type="radio" name="contentConsent" value="no" /> No</label>
+              <label class="radio-label"><input type="radio" name="contentConsent" value="ask" /> Ask me first</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. Client Agreement -->
+        <div class="form-section">
+          <h3 class="form-section__title">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            Client Agreement
+          </h3>
+
+          <div class="agreement-block" id="agreementBlock">
+            <div class="agreement-toggle" id="agreementToggle">
+              <span>Read the Atkins Performance Coaching Agreement</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
+            <div class="agreement-text">
+              <div class="agreement-text__inner">
+                <h4>1. Services</h4>
+                <p>The Coach agrees to provide strength and conditioning coaching services as outlined in the agreed package. This may include online programming, movement assessments, and progress reviews.</p>
+                <h4>2. Health Declaration</h4>
+                <p>The Client confirms they have disclosed any pre-existing medical conditions, injuries, or medications that may affect their ability to train. The Client agrees to inform the Coach of any changes to their health status.</p>
+                <h4>3. Assumption of Risk</h4>
+                <p>The Client acknowledges that physical training carries inherent risk of injury. The Client participates voluntarily and accepts responsibility for their own wellbeing during and between sessions.</p>
+                <h4>4. Payment Terms</h4>
+                <p>The Client may pay monthly (£130 per month) or in full every 3 months (£350). Both options are subscriptions and renew automatically at the same price until cancelled. The minimum total on the monthly option is £390. Payment is due before the start of each membership period. Late payments may incur a suspension of services.</p>
+                <h4>5. Minimum Commitment and Cancellation</h4>
+                <p>All coaching has a minimum commitment of 3 months from the start date. Clients paying monthly agree to pay for all 3 months. Early cancellation is only available in exceptional circumstances that prevent the Client from continuing training, and must be approved by the Coach. After the first 3 months, monthly memberships continue until cancelled with 30 days' notice. The 3-month option can be cancelled at any time before the next renewal date, and coaching then continues to the end of the period already paid for. To cancel, email alan@atkinsperformance.com. This section does not affect the 14-day right to cancel in section 6.</p>
+                <h4>6. 14-Day Right to Cancel</h4>
+                <p>The Client can cancel within 14 days of signing up, for any reason, and the 3-month minimum will not apply. To cancel, email alan@atkinsperformance.com within the 14 days with a clear statement, for example: "I am cancelling my Atkins Performance coaching", with the Client's name and sign-up date. If the Client asked for coaching to start within the 14 days, the Coach may keep a fair amount for the coaching provided up to the date of cancellation, based on the number of days used. The rest will be refunded to the original payment method within 14 days of the cancellation email.</p>
+                <h4>7. Refund Policy</h4>
+                <p>After the 14-day cancellation period, memberships are non-refundable, except in cases of injury (with medical evidence) where a pro-rata credit may be offered at the Coach's discretion.</p>
+                <h4>8. Confidentiality</h4>
+                <p>The Coach will treat all client information as confidential. Training data, health information, and personal details will not be shared with third parties without written consent.</p>
+                <h4>9. Intellectual Property</h4>
+                <p>Training programmes provided are for the Client's personal use only and may not be shared, distributed, or resold.</p>
+                <h4>10. Liability</h4>
+                <p>The Coach holds valid professional indemnity and public liability insurance. The Coach's liability is limited to the value of the services purchased.</p>
+                <h4>11. Clients Under 18</h4>
+                <p>Anyone under 18 must have the approval of a parent or legal guardian before signing up. The parent or guardian agrees to these terms on the Client's behalf, confirms the health information provided is accurate, and is responsible for all payments, including the 3-month minimum commitment.</p>
+                <h4>12. Agreement</h4>
+                <p>By ticking the box below, the Client confirms they have read, understood, and agree to the terms above.</p>
+              </div>
+            </div>
+          </div>
+
+          <fieldset id="guardianFields" hidden disabled style="border:0;">
+            <p style="color:#fff;font-weight:600;margin-bottom:16px;">You're under 18, so a parent or guardian needs to complete this part.</p>
+            <div class="form-grid" style="margin-bottom:20px;">
+              <div class="form-group">
+                <label for="guardianName">Parent or guardian's full name <span class="req">*</span></label>
+                <input type="text" id="guardianName" name="guardianName" required />
+              </div>
+              <div class="form-group">
+                <label for="guardianPhone">Parent or guardian's phone <span class="req">*</span></label>
+                <input type="tel" id="guardianPhone" name="guardianPhone" required />
+              </div>
+              <div class="form-group form-grid--full">
+                <label for="guardianEmail">Parent or guardian's email <span class="req">*</span></label>
+                <input type="email" id="guardianEmail" name="guardianEmail" required />
+              </div>
+            </div>
+            <div class="agree-checkbox">
+              <input type="checkbox" id="guardianConsent" name="guardianConsent" value="yes" required />
+              <label for="guardianConsent" style="font-weight:500;cursor:pointer;text-transform:none;letter-spacing:0;font-size:.9375rem;">I am the parent or legal guardian. I approve this sign-up and agree to the Coaching Agreement, including responsibility for payments. <span class="req">*</span></label>
+            </div>
+          </fieldset>
+
+          <div class="agree-checkbox">
+            <input type="checkbox" id="clientAgreement" name="clientAgreement" required />
+            <label for="clientAgreement" style="font-weight:500;cursor:pointer;text-transform:none;letter-spacing:0;font-size:.9375rem;color:rgba(255,255,255,.75);">
+              I have read and agree to the Atkins Performance Coaching Agreement, including the 3-month minimum commitment. <span class="req">*</span>
+            </label>
+          </div>
+
+          <div class="agree-checkbox">
+            <input type="checkbox" id="startNow" name="startWithin14Days" value="yes" required />
+            <label for="startNow" style="font-weight:500;cursor:pointer;text-transform:none;letter-spacing:0;font-size:.9375rem;color:rgba(255,255,255,.75);">
+              Please start my coaching straight away. I understand I can still cancel within 14 days, and that I'll pay for the days of coaching I've had up to then. <span class="req">*</span>
+            </label>
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn btn--primary btn--large">Sign up and pay</button>
+            <p style="margin-top:14px;font-size:.8rem;color:rgba(255,255,255,.3);">Your information is kept confidential and will only be used for your coaching programme.</p>
+          </div>
+        </div>
+
+      </form>
     </div>
   </div>
 </section>
 
-<!-- ── Pricing Preview ───────────────────────────────────── -->
-<section class="section section--dark">
-  <div class="container">
-    <div class="section__header">
-      <span class="eyebrow eyebrow--light">Pricing</span>
-      <h2 class="display-md">Simple Pricing.<br />No Hidden Fees.</h2>
-      <p>One service, everything included. Three ways to commit — all with a price-lock guarantee.</p>
-    </div>
-
-    <div class="pricing-grid">
-
-      <!-- 1 Month -->
-      <div class="pricing-card fade-up">
-        <div class="pricing-card__name">1-Month</div>
-        <div class="pricing-card__price">
-          <span class="currency">£</span>
-          <span class="amount">60</span>
-          <span class="period">/mo</span>
-        </div>
-        <p class="pricing-card__sub">Cancel with 30 days' notice</p>
-        <div class="pricing-card__divider"></div>
-        <div class="pricing-card__features">
-          <div class="pricing-card__feature">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            Individualised sport-specific programme
-          </div>
-          <div class="pricing-card__feature">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            Weekly delivery via TrainHeroic
-          </div>
-          <div class="pricing-card__feature">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            Daily WhatsApp support
-          </div>
-          <div class="pricing-card__feature">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            MSc-qualified coaching
-          </div>
-        </div>
-        <p class="pricing-card__tag">Perfect for trying the service</p>
-        <a class="btn btn--outline btn--block" href="signup.html">Get Started</a>
-      </div>
-
-      <!-- 6 Month -->
-      <div class="pricing-card pricing-card--featured fade-up">
-        <div class="pricing-card__badge">Most Popular · Save 8%</div>
-        <div class="pricing-card__name">6-Month</div>
-        <div class="pricing-card__price">
-          <span class="currency">£</span>
-          <span class="amount">330</span>
-          <span class="period">total</span>
-        </div>
-        <p class="pricing-card__sub">£55/mo · Rate locked for 6 months</p>
-        <div class="pricing-card__divider"></div>
-        <div class="pricing-card__features">
-          <div class="pricing-card__feature">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            Everything in 1-Month
-          </div>
-          <div class="pricing-card__feature">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            8% saving vs monthly
-          </div>
-          <div class="pricing-card__feature">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            Price locked for 6 months
-          </div>
-          <div class="pricing-card__feature">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            Full season periodisation
-          </div>
-        </div>
-        <p class="pricing-card__tag">Best for athletes with a season to prepare for</p>
-        <a class="btn btn--primary btn--block" href="signup.html">Get Started</a>
-      </div>
-
-      <!-- 12 Month -->
-      <div class="pricing-card fade-up">
-        <div class="pricing-card__name">12-Month</div>
-        <div class="pricing-card__price">
-          <span class="currency">£</span>
-          <span class="amount">648</span>
-          <span class="period">total</span>
-        </div>
-        <p class="pricing-card__sub">£54/mo · Maximum price protection</p>
-        <div class="pricing-card__divider"></div>
-        <div class="pricing-card__features">
-          <div class="pricing-card__feature">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            Everything in 1-Month
-          </div>
-          <div class="pricing-card__feature">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            10% saving vs monthly
-          </div>
-          <div class="pricing-card__feature">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            Rate stays even as prices rise
-          </div>
-          <div class="pricing-card__feature">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            Two-season annual plan
-          </div>
-        </div>
-        <p class="pricing-card__tag">Best for long-term athletic development</p>
-        <a class="btn btn--outline btn--block" href="signup.html">Get Started</a>
-      </div>
-
-    </div>
-    <div class="text-center mt-32">
-      <a href="pricing.html" style="color:rgba(255,255,255,.45);font-size:.875rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;">See full pricing &amp; FAQ →</a>
-    </div>
-  </div>
-</section>
-
-<!-- ── CTA Banner ────────────────────────────────────────── -->
-<div class="cta-banner">
-  <div class="container">
-    <div class="cta-banner__inner">
-      <h2 class="display-md">Ready to Take Your<br />Training to the Next Level?</h2>
-      <p>Get a fully individualised, sport-specific programme delivered to your phone every week. First programme within 24 hours of signing up.</p>
-      <a class="btn btn--white btn--large" href="signup.html">Sign Up Now</a>
-    </div>
-  </div>
-</div>
-
-<!-- ── Footer ────────────────────────────────────────────── -->
-<footer class="footer">
-  <div class="container">
-    <div class="footer__grid">
-      <div class="footer__brand">
-        <img src="assets/logo.png" alt="Atkins Performance" />
-        <p>Sport-specific strength and conditioning coaching for athletes who take their performance seriously.</p>
-      </div>
-      <div class="footer__col">
-        <h5>Pages</h5>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="pricing.html">Pricing</a></li>
-          <li><a href="signup.html">Sign Up</a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h5>Contact</h5>
-        <ul>
-          <li><a href="mailto:alan@atkinsperformance.com">alan@atkinsperformance.com</a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h5>Social</h5>
-        <div class="footer__social">
-          <a href="https://instagram.com/Atkins.Performance" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-          </a>
-          <a href="https://www.youtube.com/@Atkins.Performance" target="_blank" rel="noopener" aria-label="YouTube">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.97C18.88 4 12 4 12 4s-6.88 0-8.59.45A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.44a2.78 2.78 0 0 0 1.95-1.97A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
-          </a>
-        </div>
-      </div>
-    </div>
-    <div class="footer__bottom">
-      <span>© 2026 Atkins Performance. All rights reserved.</span>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="mailto:alan@atkinsperformance.com">alan@atkinsperformance.com</a>
-    </div>
+<footer class="lp-footer">
+  <div class="container footer__bottom">
+    <span>© 2026 Atkins Performance</span>
+    <a href="about.html">About</a>
+    <a href="services.html">How it works</a>
+    <a href="https://instagram.com/Atkins.Performance" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.youtube.com/@Atkins.Performance" target="_blank" rel="noopener">YouTube</a>
+    <a href="mailto:alan@atkinsperformance.com">alan@atkinsperformance.com</a>
+    <a href="privacy.html">Privacy Policy</a>
   </div>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <script src="js/main.js"></script>
+<script src="js/landing.js"></script>
 </body>
 </html>

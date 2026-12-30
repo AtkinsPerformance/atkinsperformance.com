@@ -1110,7 +1110,7 @@ textarea { resize: vertical; min-height: 100px; }
 .agreement-toggle svg { flex-shrink: 0; transition: transform var(--t); color: var(--blue-light); }
 .agreement-block.open .agreement-toggle svg { transform: rotate(180deg); }
 .agreement-text { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
-.agreement-block.open .agreement-text { max-height: 2000px; }
+.agreement-block.open .agreement-text { max-height: 4000px; }
 .agreement-text__inner {
   padding-top: 18px;
   border-top: 1px solid rgba(255,255,255,.07);

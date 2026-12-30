@@ -4,9 +4,8 @@
 
 /* ── Stripe Payment Link URLs ───────────────────────────────── */
 const STRIPE_LINKS = {
-  '1-month':  'https://buy.stripe.com/fZu7sLcRrc918THdgna7C03',
-  '6-months': 'https://buy.stripe.com/cNifZhcRreh98THfova7C04',
-  '12-months':'https://buy.stripe.com/5kQ8wPdVv5KD7PD1xFa7C05',
+  'monthly':  'https://buy.stripe.com/6oU7sL6t36OH7PDekra7C06',
+  '3-months': 'https://buy.stripe.com/bJe8wP2cNa0T0nb5NVa7C07',
 };
 
 /* ── EmailJS config ─────────────────────────────────────────── */
@@ -222,6 +221,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const signupForm  = document.getElementById('signupForm');
   const confirmMsg  = document.getElementById('formConfirm');
   const submitBtn   = signupForm?.querySelector('button[type="submit"]');
+  const submitLabel = submitBtn?.textContent;
 
   if (signupForm) {
 
@@ -277,6 +277,8 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       if (agreed) agreed.setCustomValidity('');
 
+      if (!signupForm.reportValidity()) return;
+
       // ── 5. Membership selection
       const membershipInput = signupForm.querySelector('input[name="membership"]:checked');
       if (!membershipInput) {
@@ -326,8 +328,9 @@ document.addEventListener('DOMContentLoaded', () => {
             "Here's what happens next:\n\n" +
             '1. Complete your payment (if you haven\'t already) using the link you were just taken to.\n' +
             '2. Alan will be in touch within 24 hours on WhatsApp to confirm your details.\n' +
-            '3. You\'ll receive a link to set up your TrainHeroic account.\n' +
+            '3. He\'ll send you everything you need to get your training on your phone.\n' +
             '4. Your first week\'s programme will be live and ready to go.\n\n' +
+            'You can cancel within 14 days of signing up by emailing alan@atkinsperformance.com. You\'d pay only for the days of coaching you\'ve had, and the rest is refunded. After that, the 3-month minimum applies.\n\n' +
             'If you have any questions, reply to this email or message alan@atkinsperformance.com.\n\n' +
             'Alan Atkins\n' +
             'Atkins Performance\n' +
@@ -335,9 +338,9 @@ document.addEventListener('DOMContentLoaded', () => {
           );
         }
 
-        RATE.record(); // log submission timestamp
-
-        await fetch('https://api.web3forms.com/submit', { method: 'POST', body: clean });
+        const res = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: clean });
+        if (!res.ok) throw new Error('Web3Forms ' + res.status);
+        RATE.record();
 
         // Send confirmation email to client via EmailJS
         if (email && typeof emailjs !== 'undefined') {
@@ -346,10 +349,15 @@ document.addEventListener('DOMContentLoaded', () => {
             first_name: name.split(' ')[0] || 'there',
             full_name:  name,
             plan:       plan,
-          });
+          }).catch(() => {});
         }
       } catch (err) {
-        // Silent fail — still redirect to Stripe
+        alert('Sorry, your form did not send. Please try again, or email alan@atkinsperformance.com.');
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = submitLabel;
+        }
+        return;
       }
 
       // ── 8. Redirect to Stripe
@@ -369,7 +377,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         if (submitBtn) {
           submitBtn.disabled = false;
-          submitBtn.textContent = 'Sign Up';
+          submitBtn.textContent = submitLabel;
         }
       }
     });

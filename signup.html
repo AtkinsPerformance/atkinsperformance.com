@@ -64,7 +64,7 @@
   <div class="container">
     <span class="eyebrow eyebrow--light">Join Now</span>
     <h1 class="display-lg">Sign Up</h1>
-    <p>Complete the form below. Alan will review your details and be in touch within 24 hours to get you started.</p>
+    <p>Complete the form below, then pay securely through Stripe. Alan will message you within 24 hours to get you started.</p>
   </div>
 </div>
 
@@ -83,7 +83,7 @@
 
       <form id="signupForm" novalidate>
 
-        <!-- Honeypot: hidden from real users, bots fill it — triggers silent reject -->
+        <!-- Honeypot: hidden from real users, bots fill it, triggers silent reject -->
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" />
 
         <!-- 1. Personal Info -->
@@ -199,7 +199,7 @@
             </div>
             <div class="form-group">
               <label for="nextSeason">Next season / competition start <span class="req">*</span></label>
-              <input type="text" id="nextSeason" name="nextSeason" required placeholder="e.g. September 2025" />
+              <input type="text" id="nextSeason" name="nextSeason" required placeholder="e.g. September" />
             </div>
             <div class="form-group form-grid--full">
               <label for="practiceHours">Hours/week of sport-specific training or practice <span class="req">*</span></label>
@@ -215,7 +215,7 @@
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v6a6 6 0 0 0 12 0V4"/><line x1="4" y1="20" x2="20" y2="20"/></svg>
             Strength Benchmarks
           </h3>
-          <p style="font-size:.875rem;color:rgba(255,255,255,.4);margin-bottom:20px;">Optional — enter 0 or leave blank if untested.</p>
+          <p style="font-size:.875rem;color:rgba(255,255,255,.4);margin-bottom:20px;">Optional, enter 0 or leave blank if untested.</p>
           <div class="form-grid">
             <div class="form-group">
               <label for="squat1rm">Back squat 1RM or estimated max (kg)</label>
@@ -249,7 +249,7 @@
             </div>
             <div class="form-group form-grid--full">
               <label for="currentInjuries">Any current injuries or pain? <span class="req">*</span></label>
-              <textarea id="currentInjuries" name="currentInjuries" rows="2" required placeholder="e.g. Mild left knee pain — or write 'None'"></textarea>
+              <textarea id="currentInjuries" name="currentInjuries" rows="2" required placeholder="e.g. Mild left knee pain, or write 'None'"></textarea>
             </div>
             <div class="form-group form-grid--full">
               <label for="pastInjuries">Any previous significant injuries?</label>
@@ -265,7 +265,7 @@
             </div>
             <div class="form-group">
               <label for="medicalConditions">Medical conditions Alan should know about?</label>
-              <input type="text" id="medicalConditions" name="medicalConditions" placeholder="e.g. Asthma — or write 'None'" />
+              <input type="text" id="medicalConditions" name="medicalConditions" placeholder="e.g. Asthma, or write 'None'" />
             </div>
           </div>
         </div>
@@ -307,9 +307,8 @@
             <div class="form-group form-grid--full">
               <label>Preferred membership <span class="req">*</span></label>
               <div class="radio-group" style="margin-top:8px;">
-                <label class="radio-label"><input type="radio" name="membership" value="1-month" required /> 1 Month — £60</label>
-                <label class="radio-label"><input type="radio" name="membership" value="6-months" /> 6 Months — £330 (£55/mo)</label>
-                <label class="radio-label"><input type="radio" name="membership" value="12-months" /> 12 Months — £648 (£54/mo)</label>
+                <label class="radio-label"><input type="radio" name="membership" value="monthly" required /> £130 a month (3-month minimum)</label>
+                <label class="radio-label"><input type="radio" name="membership" value="3-months" /> £350 every 3 months, paid in full upfront</label>
               </div>
             </div>
             <div class="form-group">
@@ -367,32 +366,65 @@
                 <h4>3. Assumption of Risk</h4>
                 <p>The Client acknowledges that physical training carries inherent risk of injury. The Client participates voluntarily and accepts responsibility for their own wellbeing during and between sessions.</p>
                 <h4>4. Payment Terms</h4>
-                <p>Payment is due before the start of each membership period. Late payments may incur a suspension of services.</p>
-                <h4>5. Cancellation Policy</h4>
-                <p>1-month memberships can be cancelled at any time with 30 days' notice. 6-month and 12-month memberships are committed for the full term.</p>
-                <h4>6. Refund Policy</h4>
-                <p>Memberships are non-refundable once started, except in cases of injury (with medical evidence) where a pro-rata credit may be offered at the Coach's discretion.</p>
-                <h4>7. Confidentiality</h4>
+                <p>The Client may pay monthly (£130 per month) or in full every 3 months (£350). Both options are subscriptions and renew automatically at the same price until cancelled. The minimum total on the monthly option is £390. Payment is due before the start of each membership period. Late payments may incur a suspension of services.</p>
+                <h4>5. Minimum Commitment and Cancellation</h4>
+                <p>All coaching has a minimum commitment of 3 months from the start date. Clients paying monthly agree to pay for all 3 months. Early cancellation is only available in exceptional circumstances that prevent the Client from continuing training, and must be approved by the Coach. After the first 3 months, monthly memberships continue until cancelled with 30 days' notice. The 3-month option can be cancelled at any time before the next renewal date, and coaching then continues to the end of the period already paid for. To cancel, email alan@atkinsperformance.com. This section does not affect the 14-day right to cancel in section 6.</p>
+                <h4>6. 14-Day Right to Cancel</h4>
+                <p>The Client can cancel within 14 days of signing up, for any reason, and the 3-month minimum will not apply. To cancel, email alan@atkinsperformance.com within the 14 days with a clear statement, for example: "I am cancelling my Atkins Performance coaching", with the Client's name and sign-up date. If the Client asked for coaching to start within the 14 days, the Coach may keep a fair amount for the coaching provided up to the date of cancellation, based on the number of days used. The rest will be refunded to the original payment method within 14 days of the cancellation email.</p>
+                <h4>7. Refund Policy</h4>
+                <p>After the 14-day cancellation period, memberships are non-refundable, except in cases of injury (with medical evidence) where a pro-rata credit may be offered at the Coach's discretion.</p>
+                <h4>8. Confidentiality</h4>
                 <p>The Coach will treat all client information as confidential. Training data, health information, and personal details will not be shared with third parties without written consent.</p>
-                <h4>8. Intellectual Property</h4>
+                <h4>9. Intellectual Property</h4>
                 <p>Training programmes provided are for the Client's personal use only and may not be shared, distributed, or resold.</p>
-                <h4>9. Liability</h4>
+                <h4>10. Liability</h4>
                 <p>The Coach holds valid professional indemnity and public liability insurance. The Coach's liability is limited to the value of the services purchased.</p>
-                <h4>10. Agreement</h4>
+                <h4>11. Clients Under 18</h4>
+                <p>Anyone under 18 must have the approval of a parent or legal guardian before signing up. The parent or guardian agrees to these terms on the Client's behalf, confirms the health information provided is accurate, and is responsible for all payments, including the 3-month minimum commitment.</p>
+                <h4>12. Agreement</h4>
                 <p>By ticking the box below, the Client confirms they have read, understood, and agree to the terms above.</p>
               </div>
             </div>
           </div>
 
+          <fieldset id="guardianFields" hidden disabled style="border:0;">
+            <p style="color:#fff;font-weight:600;margin-bottom:16px;">You're under 18, so a parent or guardian needs to complete this part.</p>
+            <div class="form-grid" style="margin-bottom:20px;">
+              <div class="form-group">
+                <label for="guardianName">Parent or guardian's full name <span class="req">*</span></label>
+                <input type="text" id="guardianName" name="guardianName" required />
+              </div>
+              <div class="form-group">
+                <label for="guardianPhone">Parent or guardian's phone <span class="req">*</span></label>
+                <input type="tel" id="guardianPhone" name="guardianPhone" required />
+              </div>
+              <div class="form-group form-grid--full">
+                <label for="guardianEmail">Parent or guardian's email <span class="req">*</span></label>
+                <input type="email" id="guardianEmail" name="guardianEmail" required />
+              </div>
+            </div>
+            <div class="agree-checkbox">
+              <input type="checkbox" id="guardianConsent" name="guardianConsent" value="yes" required />
+              <label for="guardianConsent" style="font-weight:500;cursor:pointer;text-transform:none;letter-spacing:0;font-size:.9375rem;">I am the parent or legal guardian. I approve this sign-up and agree to the Coaching Agreement, including responsibility for payments. <span class="req">*</span></label>
+            </div>
+          </fieldset>
+
           <div class="agree-checkbox">
             <input type="checkbox" id="clientAgreement" name="clientAgreement" required />
             <label for="clientAgreement" style="font-weight:500;cursor:pointer;text-transform:none;letter-spacing:0;font-size:.9375rem;color:rgba(255,255,255,.75);">
-              I have read and agree to the Atkins Performance Coaching Agreement. <span class="req">*</span>
+              I have read and agree to the Atkins Performance Coaching Agreement, including the 3-month minimum commitment. <span class="req">*</span>
+            </label>
+          </div>
+
+          <div class="agree-checkbox">
+            <input type="checkbox" id="startNow" name="startWithin14Days" value="yes" required />
+            <label for="startNow" style="font-weight:500;cursor:pointer;text-transform:none;letter-spacing:0;font-size:.9375rem;color:rgba(255,255,255,.75);">
+              Please start my coaching straight away. I understand I can still cancel within 14 days, and that I'll pay for the days of coaching I've had up to then. <span class="req">*</span>
             </label>
           </div>
 
           <div class="form-submit">
-            <button type="submit" class="btn btn--primary btn--large">Sign Up</button>
+            <button type="submit" class="btn btn--primary btn--large">Sign up and pay</button>
             <p style="margin-top:14px;font-size:.8rem;color:rgba(255,255,255,.3);">Your information is kept confidential and will only be used for your coaching programme.</p>
           </div>
         </div>
@@ -415,5 +447,6 @@
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <script src="js/main.js"></script>
+<script src="js/landing.js"></script>
 </body>
 </html>
